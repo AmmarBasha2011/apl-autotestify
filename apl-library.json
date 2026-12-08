@@ -1,0 +1,20 @@
+{
+  "name": "autotestify",
+  "package": "autotestify",
+  "version": "1.0.0",
+  "title": "مكتبة autotestify — مكتبة autotestify للغة APL للغة APL",
+  "description": "مكتبة autotestify للغة APL. كلمات عربية للغة APL تلف حزمة autotestify.",
+  "entry": "autotestify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "autotestify"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "autotestify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-autotestify"
+}
